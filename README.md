@@ -48,6 +48,7 @@ from Grounded Videos</h1>
 
 
 ## ✨ News
+- **Dec 18, 2026**: WorldSculpt is accepted to ICLR 2027. See you in San Francisco 🇺🇸!
 - **Sep 14, 2026**: 🔥🔥 [ComfyUI integration](https://github.com/jtydhr88/ComfyUI-WorldSculpt) is now available 🎨. Many thanks to [Terry Jia (@jtydhr88)](https://github.com/jtydhr88) for the wonderful implementation!
 - **Sep 2, 2026**: 🔥🔥 Released inference codes 📟, checkpoints 🤗, arXiv 📚, and project page 🏠.
 
